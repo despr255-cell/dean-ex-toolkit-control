@@ -1,13 +1,13 @@
 {
   "release": {
-    "version": "1.9.105",
-    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.105/Dean_ExToolkit_v1.9.105_GIF_PNG_FIX_DELTA_FROM_1.9.104.zip",
-    "sha256": "10683b6673c168b6e50bb8dbc1c39d80684c889feecea855504c943341814787",
-    "notes": "Вкладка GIF: исправлена настройка вывода PNG в After Effects, добавлена диагностика.",
+    "version": "1.9.106",
+    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.106/Dean_ExToolkit_v1.9.106_GIF_TIFF_DELTA_FROM_1.9.105.zip",
+    "sha256": "b7fc92c0de9c3082dc03c091c20c7294a119dd7210157136eb58606ce805d7ad",
+    "notes": "Вкладка GIF работает в After Effects 2025/2026: кадры рендерятся через встроенный шаблон TIFF с альфа-каналом.",
     "package_type": "delta",
-    "base_version": "1.9.104",
-    "full_download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.105/Dean_ExToolkit_v1.9.105_FULL.zip",
-    "full_sha256": "e6959d332e3dea24aca86dab35ca96439849b60d6004f61063dcac2fcba3227a"
+    "base_version": "1.9.105",
+    "full_download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.106/Dean_ExToolkit_v1.9.106_FULL.zip",
+    "full_sha256": "881dd092e950b7509431d74819a994776b3cd99ac52c35a6b8425e7f77f87044"
   },
-  "signature": "cUO39BAUQVZ3v3h8b5UHsJrgcWKdADn8wHR1UrIisq09juj8hqcDANSi6OGA6qW0t+b9Nq95QtPGqm95UZ7fNzNp2xWBSqI/0XzO/GXuXqr6uo9ANchi173rO2MdtiJdhxJFok7St0Tt9SSG4O5vdqP037SBoiYHCPdg9F+FtIWE9aCf9rGnalBT3IPWQVXYQRFaZxjKwwYWUmV1tuHd1LkVukKiDuvhO9tG8Sjff0j2BnTWNna6b6rY/yfwot3/75DRiuoS1ghC3H9SZlAu11g6ep418sl7sgQKhk+7VpA7URzyhxduynwan4B1xnwZZ7h/9DGT3j7P2wj5wnpOsAr3Q68jeZYIxDR/xNzwlOA3QM4k1rgQ+kXx4UVYkE/lg18If4IzYLvkS9SbgbIrmGSa9eJJZ0kSQOy1qrRIuFNKguR2hx+c4xLWXbtjRzOeUySi7KC9hwmsA+Ij8su+ZSAiZ5cNN0ZVsWh48RO/rM7w11Nw+56aN3yAQtTjfyDW"
+  "signature": "ljt60cc52W9TbpN8n+71V0pDI7MzW6TyQ78R/EQzvTt3djP8qGHfo49vnHMleUyhyJNEMVDie2YgW3ftkgzzyHGJIOWG/5HlSN4yg48/+JpW3YCfzSsm4joCWupAtMVTsQtjw26usD3/9F/I0ufvgd0wJt1c8ZAWf4U4E4qKNowsu5C8FFOe4vxhQm61M/X1h7SIJAqTCGLOMNpuJamoevjF4AE+zr36IyN/W6HW5ZScfCMljU7ygN1m6b7xWGCuyGfELC4WrPCptCY+6/ntKhxE3Olm7w5UqYG4b7ovbaa+kPnK3qz/ZDSSLUbzMYkhB0U4iKGnxCepzdBf6KzAUls/zrVaQ9L4O7tT0aEcu1rSy9euCGTezYoSDxHbAl54Z1+zKAtCKumQXQ0kzgTX4ydthmGt83MMy99F00JUGBVnblWpeW5mzPBwxp6QdVpi8YgK5LMHS1dnxwtqVTzANPrywdUsqAUEqHuKJJ506fhjpZFCkISrG8ed0HR8jvjL"
 }
