@@ -1,11 +1,11 @@
 {
   "release": {
-    "version": "1.9.97",
-    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.97/Dean_ExToolkit_v1.9.97_WINDOWS_UPDATER_RECOVERY_DELTA_FROM_1.9.95.zip",
-    "sha256": "134acc4acc100743cd5bfd1f46f88e2beff9a0cae2a2cf940d48d36eb20e9828",
-    "notes": "Recovery Delta from 1.9.95. Fixes Windows updater startup/status reporting, uses unique CEP temp status file, adds startup/download heartbeat and explicit diagnostics, removes silent UAC relaunch. Retains 1.9.96 ORANGE PROMO preview and shape-shadow scale compensation.",
+    "version": "1.9.97a",
+    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.97a/Dean_ExToolkit_v1.9.97a_DELTA_FROM_1.9.97.zip",
+    "sha256": "2da941bbe2a9eac947351b07f68b0a9325aa2aa61860ca1916bfeb66eb60cde0",
+    "notes": "Test Delta from 1.9.97. Version label changed to 1.9.97a; updater version comparison now recognizes alphabetic suffixes as newer than the unsuffixed version.",
     "package_type": "delta",
-    "base_version": "1.9.95"
+    "base_version": "1.9.97"
   },
-  "signature": "aI8SimbLWUXr1P8aElcP0dkvfG/8YvHuVbM+gAC0BV4DxUOQtkJPr8HLWQHjupVlJwufUJllHGhUxJliyllzrQLyoEeRGPjo7AhanA81cx9w1rC2T7/BjEc2mKdgRF7pabwoQEr/dYWc8n0+nHbS3O3zei4yogK8XN1Xl+8l2shHp4SiAILMfJVY7dVDOycO37dF0E3BQCd7Rxw4JLP9cVphH82nfkVkePVqFBGjAQPBNuhKMju8MUt2ZYZexV0+OjU5xIv2JnHylfepMnLyl5w037zyav5GqKjxXP/M58goSVfJRdEBPrenDZrU5+Mq7nZdQJARwkAsMX3/ipx0WgOV8OvoxqZfCuzqOhsbUsxYYw11HKQg42XyXOkz/aDIMPLhDWvXUnl4vlXxuRACjV+qNQwl47rnjndqhcOalk9XVZFxnNU1cAjntxCw1kQlg63OWjA2ewU2oqcONDJR3Ncf8KL62WdeCAf1bd9NKlOcONkUL4t4kom9G6/tdW0v"
+  "signature": "AQnfsELXdmk7ixioNRtr8xeZZK+i6BwumRZVYdIoDr4EuGChG4svFIacKd1dqlX5Z8gYg6c6lKOjvZGfRHCRonejBrDvdDjogMdsppIwssATZpDg5RHcFpTYegxx78mGpJG/j9seruxKzCwluHEQM6pO/emsDCUDwRpyj2Lh/7bPQL0/lGDDbhqjVGHIYBvf0cKslFUYG1IKIfZiN5Cgj55v2l+YfVwCRTboEB0gG2zIvFtMe6gyYSnMbd8VwJS6Eibkb4a5tPOKNycMEv047TmuYsyZSvsGgucybiBwHDwu5P5R/xccVfcJ9HRRH7BDiLwx+Xch3WcE1l3BbbXWCYCDJyRi+8Yd+k6vsrudRjhsId7AMOUfEL7MfvqfatPEjwSYjOde8/qTEvzCpRVZkMflu1z7RdM66jr44bUIWPws2uMj9MR+wYzBHEvXw7uWLGak3NDFDd1irwJ17jB5YvR4pOG7bSgy3X8C61FgTvpipOsSINd3GJDu/GME5kYR"
 }
