@@ -1,11 +1,11 @@
 {
   "release": {
-    "version": "1.9.97a",
-    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.97a/Dean_ExToolkit_v1.9.97a_DELTA_FROM_1.9.97.zip",
-    "sha256": "2da941bbe2a9eac947351b07f68b0a9325aa2aa61860ca1916bfeb66eb60cde0",
-    "notes": "Test Delta from 1.9.97. Version label changed to 1.9.97a; updater version comparison now recognizes alphabetic suffixes as newer than the unsuffixed version.",
+    "version": "1.9.98",
+    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.98/Dean_ExToolkit_v1.9.98_DELTA_FROM_1.9.97.zip",
+    "sha256": "76506f587d057d1191e75e5a1fed35acea901fc028a155b98a9da22b61c7b094",
+    "notes": "Test Delta from 1.9.97. Uses numeric version 1.9.98 so the existing 1.9.97 updater can detect it; includes the corrected version comparison logic for alphabetic suffixes.",
     "package_type": "delta",
     "base_version": "1.9.97"
   },
-  "signature": "AQnfsELXdmk7ixioNRtr8xeZZK+i6BwumRZVYdIoDr4EuGChG4svFIacKd1dqlX5Z8gYg6c6lKOjvZGfRHCRonejBrDvdDjogMdsppIwssATZpDg5RHcFpTYegxx78mGpJG/j9seruxKzCwluHEQM6pO/emsDCUDwRpyj2Lh/7bPQL0/lGDDbhqjVGHIYBvf0cKslFUYG1IKIfZiN5Cgj55v2l+YfVwCRTboEB0gG2zIvFtMe6gyYSnMbd8VwJS6Eibkb4a5tPOKNycMEv047TmuYsyZSvsGgucybiBwHDwu5P5R/xccVfcJ9HRRH7BDiLwx+Xch3WcE1l3BbbXWCYCDJyRi+8Yd+k6vsrudRjhsId7AMOUfEL7MfvqfatPEjwSYjOde8/qTEvzCpRVZkMflu1z7RdM66jr44bUIWPws2uMj9MR+wYzBHEvXw7uWLGak3NDFDd1irwJ17jB5YvR4pOG7bSgy3X8C61FgTvpipOsSINd3GJDu/GME5kYR"
+  "signature": "qulFV1WIzZBcd5lPSCdQT9Lhn6EG6JqeCJa7JKP/h1PQTJoPbNB2Q5NRdvcAvTXFW6rw9oseZFB5fjFSoG4cvMRqm83+5EabiYC2YOUYGBTyXxQ2H3RbWjb31MpzYVKW2pCZdPbMdTUQoqmEz50nWUb6hxX3V+Luxwm7RGxzPCyVQpQ1BdGp352rxxYaRoH+WW4PbXq37yzMm+5vvCvO6bSmg0RiVPUMjon7d88zPHc9K6Kfd4rKKxBzyQ8g02LIA/b6HSnQXvF8mWfEOV8D+tAPN2A6D/GRqYfnX6YneKq7WoD0OOko/veDG/xHDLcM18cJGeVqOPD9AHNsjKmPUWfcoyhffsKpFfcZmZD2s878OPa8WafDRIRwtzQtkbl4/MbhswWdAz9F7e/yED+PAr11gvInfr1QdBhoMTzDkPszfdh0aKSspwebMKAC/UzJIHbsNA6RkrEYQ0kVL+3S6svT7BxmB5itwPxpnznOIAGQztkKMyTHPErfZ4K0EPYk"
 }
