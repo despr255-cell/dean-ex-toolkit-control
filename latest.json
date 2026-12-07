@@ -1,13 +1,13 @@
 {
   "release": {
-    "version": "1.9.106",
-    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.106/Dean_ExToolkit_v1.9.106_GIF_TIFF_DELTA_FROM_1.9.105.zip",
-    "sha256": "b7fc92c0de9c3082dc03c091c20c7294a119dd7210157136eb58606ce805d7ad",
-    "notes": "Вкладка GIF работает в After Effects 2025/2026: кадры рендерятся через встроенный шаблон TIFF с альфа-каналом.",
+    "version": "1.9.107",
+    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.107/Dean_ExToolkit_v1.9.107_EMOJI_DELTA_FROM_1.9.106.zip",
+    "sha256": "569569bfc4492cd2f9c9cdfd1ad8d3a86ad2852ea170cc576d0c543d215a773f",
+    "notes": "Новая вкладка «Эмодзи»: разбивка длинной композиции на квадраты 512×512. GIF: кнопка «Открыть папку» открывает папку с файлом.",
     "package_type": "delta",
-    "base_version": "1.9.105",
-    "full_download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.106/Dean_ExToolkit_v1.9.106_FULL.zip",
-    "full_sha256": "881dd092e950b7509431d74819a994776b3cd99ac52c35a6b8425e7f77f87044"
+    "base_version": "1.9.106",
+    "full_download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.107/Dean_ExToolkit_v1.9.107_FULL.zip",
+    "full_sha256": "193fb968e3f6450823000700b4cfa98aefe1706f4b8045fdb686c0e87ee30dba"
   },
-  "signature": "ljt60cc52W9TbpN8n+71V0pDI7MzW6TyQ78R/EQzvTt3djP8qGHfo49vnHMleUyhyJNEMVDie2YgW3ftkgzzyHGJIOWG/5HlSN4yg48/+JpW3YCfzSsm4joCWupAtMVTsQtjw26usD3/9F/I0ufvgd0wJt1c8ZAWf4U4E4qKNowsu5C8FFOe4vxhQm61M/X1h7SIJAqTCGLOMNpuJamoevjF4AE+zr36IyN/W6HW5ZScfCMljU7ygN1m6b7xWGCuyGfELC4WrPCptCY+6/ntKhxE3Olm7w5UqYG4b7ovbaa+kPnK3qz/ZDSSLUbzMYkhB0U4iKGnxCepzdBf6KzAUls/zrVaQ9L4O7tT0aEcu1rSy9euCGTezYoSDxHbAl54Z1+zKAtCKumQXQ0kzgTX4ydthmGt83MMy99F00JUGBVnblWpeW5mzPBwxp6QdVpi8YgK5LMHS1dnxwtqVTzANPrywdUsqAUEqHuKJJ506fhjpZFCkISrG8ed0HR8jvjL"
+  "signature": "mVB+ng0MdIdPQDJxteFCU9thLFn2aRg9AdRhRf92Eb3wMRJsW616sMx22p9ceTS4iZ2mQyBciPIActUVUvDL3axW72zPzORiovMkWyQuA3/xOuwLkqLLrnS9/TopCjryyo6BT2L7dLILJ9WxNXF5Q2FBArSS5Z+3rntGXCBNEHtXoOePc8LZhiLPAlH+D6bnujGdVIrllI473zPQeEVJY7ft3uvgDavhOpSBWdk+2gQ6O2jlh42MH6M1pusaHNAt/3468wW+Wo16ApOyCrq6mPOHADvgxhExI3OLr8/zp7VXM2IqQ5Jomo/3rJDGlUNtUlEVy8fLhktpqwcic/obD+xPFnFjaUIALgQVd7o30NuBR4eIydAH78Nn6jUwotmHND2WtD5PKKKrO+Vv27Xh2vNUovOnvfvNOIx+WA2chf2FtGAP1p7B/bRhk8PttKYEyvn+vAeVuzXU7R98hecamYLJkR/c3YSkWrSlFMpBUMUWBGnKhoVeOhQsD3/XH+ZG"
 }
