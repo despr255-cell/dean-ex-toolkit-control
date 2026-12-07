@@ -1,13 +1,13 @@
 {
   "release": {
-    "version": "1.9.104",
-    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.104/Dean_ExToolkit_v1.9.104_GIF_FIX_DELTA_FROM_1.9.103.zip",
-    "sha256": "722cc5e8e10e24b63093110a36918b4398d4813876b9486dada785d7fdf2842b",
-    "notes": "Исправлена ошибка вкладки GIF «Node.js is unavailable».",
+    "version": "1.9.105",
+    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.105/Dean_ExToolkit_v1.9.105_GIF_PNG_FIX_DELTA_FROM_1.9.104.zip",
+    "sha256": "10683b6673c168b6e50bb8dbc1c39d80684c889feecea855504c943341814787",
+    "notes": "Вкладка GIF: исправлена настройка вывода PNG в After Effects, добавлена диагностика.",
     "package_type": "delta",
-    "base_version": "1.9.103",
-    "full_download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.104/Dean_ExToolkit_v1.9.104_FULL.zip",
-    "full_sha256": "8ea5ff5be83764c170eb7c3ad34b057250251531e59d33a234653ca4ede849f2"
+    "base_version": "1.9.104",
+    "full_download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.105/Dean_ExToolkit_v1.9.105_FULL.zip",
+    "full_sha256": "e6959d332e3dea24aca86dab35ca96439849b60d6004f61063dcac2fcba3227a"
   },
-  "signature": "K5z7NmYvIMtaYgNOkvG5xZ2iMwP2qLvuIsWfQL5LyY6ioFHhF89D8OTgoDIRj5XZSWzUJrThaZR0eP55emfRiMTvHp1rI/oXNCYzy+Lt0N6hozdsWB7a0co/bSPkSmkWtwad2apS3sWvESorGwm7tEKAQ9tLOn82ZYR9sT9hZt/HviNIp29baEAwLGKwZdmwBP8q91LQYvirKT5yZuVFq4/BdMecsb4iq3PneVvsnqymms2tmImnN7ecJPqXQHDwE9EhaRoFuaUKhppgACFBOqURz084Jyr6dCGS2s7EhHgSvFVi/LOBqyI1X38/ustc3YDHCD6pibKxHXtuDHs5zcA+0Hxm97SnkDdQNaw/8uM2tesz3L/xr7j1vBzNfIhubdErKr+9P6KRv+XL2JEZ5PEymL8ZMrcFgdyJfCpAaLnNijsYNU3dWQ7XniD6FX0qVgzPSG//QhgQqg1mEQ28WASk/XjmA8oImjKkC61nPz60DGKHDgx1Yn+b9OHsr1Bw"
+  "signature": "cUO39BAUQVZ3v3h8b5UHsJrgcWKdADn8wHR1UrIisq09juj8hqcDANSi6OGA6qW0t+b9Nq95QtPGqm95UZ7fNzNp2xWBSqI/0XzO/GXuXqr6uo9ANchi173rO2MdtiJdhxJFok7St0Tt9SSG4O5vdqP037SBoiYHCPdg9F+FtIWE9aCf9rGnalBT3IPWQVXYQRFaZxjKwwYWUmV1tuHd1LkVukKiDuvhO9tG8Sjff0j2BnTWNna6b6rY/yfwot3/75DRiuoS1ghC3H9SZlAu11g6ep418sl7sgQKhk+7VpA7URzyhxduynwan4B1xnwZZ7h/9DGT3j7P2wj5wnpOsAr3Q68jeZYIxDR/xNzwlOA3QM4k1rgQ+kXx4UVYkE/lg18If4IzYLvkS9SbgbIrmGSa9eJJZ0kSQOy1qrRIuFNKguR2hx+c4xLWXbtjRzOeUySi7KC9hwmsA+Ij8su+ZSAiZ5cNN0ZVsWh48RO/rM7w11Nw+56aN3yAQtTjfyDW"
 }
