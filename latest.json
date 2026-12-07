@@ -1,11 +1,11 @@
 {
   "release": {
-    "version": "1.9.101",
-    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.101/Dean_ExToolkit_v1.9.101_LIBRARY_DELTA_FROM_1.9.100.zip",
-    "sha256": "4b9311e2d21c97821251f713e1e648a8bbbb053bf8d97e1183b60bfd47053eb1",
-    "notes": "Новая вкладка «Библиотека»: анимированные элементы SpinBetter и ColdBet с превью, скачивание ProRes/HEVC/PNG/WebM и добавление в композицию.",
+    "version": "1.9.102",
+    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.102/Dean_ExToolkit_v1.9.102_LIBRARY_AUTO_DELTA_FROM_1.9.101.zip",
+    "sha256": "6aa82480bb464e91c89ad1eb749d7380d03ec967a4df42077397b84e3d6ba221",
+    "notes": "Библиотека открывается сразу, без ввода адреса и ключа.",
     "package_type": "delta",
-    "base_version": "1.9.100"
+    "base_version": "1.9.101"
   },
-  "signature": "JqTMBNy7ki7K0hrT6O46oOkpJCUmgifwayjEzaAzI0MmwF2qZV80UVBoQ0ie7eMdS5Y9/lXwA9GFZon230I5jqNKhG4zH8zPyG4GiYxswrdz1URzyQvLcfCRFfo2LN00Cu8PUjbP+IB9T13992b+qLZ11Cu8ihwqHg7I6dd6Ia885H9FjHV1zHv1zUDXQNj6UwxNoJdZUZdlx4ETQjYf6nFqGXfAwKF4F9YbWfOGLXgMS+vUrY4pVk8mv+w2Hk1w4X5DOWM2hC/i1ARfWNN/5tPS96NaS+ldrdO921eyWth4dH6KY7A4WjIkJqpOjmpTgyntd/AyeQPyOlEl11A4Pwf5B2ReGnUKPvcO0GUR1ZwXpFDhaIaSoUp6o2BcBcURYl0Sa+DFcH/Dqe9s5d3HKXmHUIs8J3rEfpW29c+zFl8/IyykbXpQt/p17sBfE1cefGaAj/15DS70MDE8EwJcCueJy02jQKUbHEprSBT1hgmtp5opLlZxEU5Q/JzXyprt"
+  "signature": "UVe8gybmpdifoO2W2XVHBcWA/323fxNdZEncRn7hVsx2eSw70D6dpEif6nYJOzdmuoYJYhNhY4wbcI6kkYFbKkK+LqcmmaBGwKZ7Hm8tmm9wBdpq1yVevPWRZmEpCy4v/NLX6n2ORYkCDW0x+Q6Tf8V8BQkwfx7DRBXV8G//5e6oe+vc2T05Ccu4vXsPW+GPldy9ygkuB/ncgD5PP09PjFQWsheK/gNXziTTF7fwqnrXygXki7dVTEt7ZbRzWH43Z1JViiKYtVkngbi2LuCLbKXEltsObNCs8HqE85SsXY95bIQe2sPgGCFy74BkYqe2/Gx6tXvZRr5g00kIBJTTbljT7rXVD4dc9JBZB146ndi0zlUfrTWDLl/EmJFZbmp/Q4USZLIAQ+DhfXkovYaqU4HQyaLTBNLAqsoNwKHT8is1nYBGHQxD7lVzBCpj75tmqMZK37soViSlNcj1Uh4bEsfLWr26oD4hEwlC9Z8LBnuKwPdohObFlKraNI0/A5by"
 }
