@@ -1,11 +1,13 @@
 {
   "release": {
-    "version": "1.9.102",
-    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.102/Dean_ExToolkit_v1.9.102_LIBRARY_AUTO_DELTA_FROM_1.9.101.zip",
-    "sha256": "6aa82480bb464e91c89ad1eb749d7380d03ec967a4df42077397b84e3d6ba221",
-    "notes": "Библиотека открывается сразу, без ввода адреса и ключа.",
+    "version": "1.9.103",
+    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.103/Dean_ExToolkit_v1.9.103_GIF_DELTA_FROM_1.9.102.zip",
+    "sha256": "adfb96570d6998ae9af538d303e1e07fd9fb51e7ae6b2d2e2cc51b402e92940e",
+    "notes": "Новая вкладка GIF: преобразование композиции в GIF с выбором качества и ограничением веса.",
     "package_type": "delta",
-    "base_version": "1.9.101"
+    "base_version": "1.9.102",
+    "full_download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.103/Dean_ExToolkit_v1.9.103_FULL.zip",
+    "full_sha256": "07c6e2ae0b4ea29a502a8d1fe18be8e23b3e8e6378205cd36006c147d3ea40de"
   },
-  "signature": "UVe8gybmpdifoO2W2XVHBcWA/323fxNdZEncRn7hVsx2eSw70D6dpEif6nYJOzdmuoYJYhNhY4wbcI6kkYFbKkK+LqcmmaBGwKZ7Hm8tmm9wBdpq1yVevPWRZmEpCy4v/NLX6n2ORYkCDW0x+Q6Tf8V8BQkwfx7DRBXV8G//5e6oe+vc2T05Ccu4vXsPW+GPldy9ygkuB/ncgD5PP09PjFQWsheK/gNXziTTF7fwqnrXygXki7dVTEt7ZbRzWH43Z1JViiKYtVkngbi2LuCLbKXEltsObNCs8HqE85SsXY95bIQe2sPgGCFy74BkYqe2/Gx6tXvZRr5g00kIBJTTbljT7rXVD4dc9JBZB146ndi0zlUfrTWDLl/EmJFZbmp/Q4USZLIAQ+DhfXkovYaqU4HQyaLTBNLAqsoNwKHT8is1nYBGHQxD7lVzBCpj75tmqMZK37soViSlNcj1Uh4bEsfLWr26oD4hEwlC9Z8LBnuKwPdohObFlKraNI0/A5by"
+  "signature": "oueX5+v0JiXmaz+NorbkmPoGMIv4T1qS4kD7VMwWTPepboH+Rm+GS0VIwfy2j9VlDRiIxU9p+BIeBURjdh1Bjc7eJYG2d1GBXKAYuSaUF+osBWghXfR0Hpeno40uAit20yCJUU50IxN+2DqZHmnww9SbPsZZIys4SEfLZk4JtBc78ABeVJElW2+tbeAs/zAMwkdi9cNd7PKFsRLbSARAy0D8IrBnKxJ5xBJgErEHeZ/HOgYkvo4iz4HThfqdjcZmLRlxFKk5yy1SBcm0EXYkSpBknJVqji81q4xEeSTK0rtjPiAuXEbUcuiVAQrni9YZQif5bQ0aDP1Xb+75gQCFI5Q+VnfnTWfnE+Fl043bSFvBDCIVRmk7Zm7CIO0pkIHOZkZR7s87uE9/X89D8a42MV7r3KEgA7x5NaUhCe0d6XlbxFzXgD7RHeBJY5rbDYWaklkJT70whVe7etaO8S+nQZUnnC5M3m7l80hbK+FxeC5biobyJSPi7sWdvfvTMGYV"
 }
