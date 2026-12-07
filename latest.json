@@ -1,13 +1,13 @@
 {
   "release": {
-    "version": "1.9.107",
-    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.107/Dean_ExToolkit_v1.9.107_EMOJI_DELTA_FROM_1.9.106.zip",
-    "sha256": "569569bfc4492cd2f9c9cdfd1ad8d3a86ad2852ea170cc576d0c543d215a773f",
-    "notes": "Новая вкладка «Эмодзи»: разбивка длинной композиции на квадраты 512×512. GIF: кнопка «Открыть папку» открывает папку с файлом.",
+    "version": "2.0",
+    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/2.0/Dean_ExToolkit_v2.0_PLATE_TEXT_DELTA_FROM_1.9.107.zip",
+    "sha256": "d1439c7b85c0f3e5b36e89488b40d8292762709afb3fa663881adbcf59af9b9d",
+    "notes": "Версия 2.0: плашки Spinbetter (обе фиолетовые) и Coldbet (синяя) добавляются сразу с фирменным текстом, привязанным к плашке.",
     "package_type": "delta",
-    "base_version": "1.9.106",
-    "full_download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.107/Dean_ExToolkit_v1.9.107_FULL.zip",
-    "full_sha256": "193fb968e3f6450823000700b4cfa98aefe1706f4b8045fdb686c0e87ee30dba"
+    "base_version": "1.9.107",
+    "full_download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/2.0/Dean_ExToolkit_v2.0_FULL.zip",
+    "full_sha256": "76a868b1b234f00767a60913e730dcff3d46a73186d77bc13ed1c39f63c2c345"
   },
-  "signature": "mVB+ng0MdIdPQDJxteFCU9thLFn2aRg9AdRhRf92Eb3wMRJsW616sMx22p9ceTS4iZ2mQyBciPIActUVUvDL3axW72zPzORiovMkWyQuA3/xOuwLkqLLrnS9/TopCjryyo6BT2L7dLILJ9WxNXF5Q2FBArSS5Z+3rntGXCBNEHtXoOePc8LZhiLPAlH+D6bnujGdVIrllI473zPQeEVJY7ft3uvgDavhOpSBWdk+2gQ6O2jlh42MH6M1pusaHNAt/3468wW+Wo16ApOyCrq6mPOHADvgxhExI3OLr8/zp7VXM2IqQ5Jomo/3rJDGlUNtUlEVy8fLhktpqwcic/obD+xPFnFjaUIALgQVd7o30NuBR4eIydAH78Nn6jUwotmHND2WtD5PKKKrO+Vv27Xh2vNUovOnvfvNOIx+WA2chf2FtGAP1p7B/bRhk8PttKYEyvn+vAeVuzXU7R98hecamYLJkR/c3YSkWrSlFMpBUMUWBGnKhoVeOhQsD3/XH+ZG"
+  "signature": "Q+yXh/3cl9ZEMu2t7Ip3GPZ//vru4vHhaAnUXZlfoGCQPZZxhO6+6mk3neGCqG/olPGWqXcCiS17RsNvJT9ju0kMsVF+95wfT+EMRpcldOsVBksBUBF7QLhH2Fff4HL8lCEXpYFZ0tUUDWZKbRAv/tcovNhRHBNPNepmCJf47nbk1PnDe6lxaDYjlfrf+gPPcB4OaCUn8J0DzLmdL2WsCe5oYu8JuaOn8/ExrqBrUpbP0jeyUJ/C/gOmjY+VlasRMTt/YQEiWcND7/BDTgnSrHmgrqeJ7m+338crXiY4ux7S2ZO44aiE8luzgHisWSh27ZQCNAABuzj0999E7tcVyoBQCFKqTfJExSS2jE615lzFx46F2O4+X2RwXVvsXUpXM3ODgkOTLmA9zXxJhU7Vlx6nSTfPZDTBDnMWCR6YiDPcaNKLgjlkVovYrw+ipwXGoGZQn5+nhhVtXBMWyOvlhyLcvKGOKVs9qwMC58LrAHhUFPr0yNont5tnSQxGmGHj"
 }
