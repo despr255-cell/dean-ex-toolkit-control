@@ -2,10 +2,10 @@
   "release": {
     "version": "1.9.100",
     "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.100/Dean_ExToolkit_v1.9.100_TEST_DELTA_FROM_1.9.99.zip",
-    "sha256": "cd04f16ffe5ba9cdf3c61439dfec93c982792bee3e9aed934ffe219df247bdfe",
-    "notes": "Test delta: version bump only, to verify in-panel updates.",
+    "sha256": "8deb689ea892c34df9f38fd9f8913ca610aa9defde6dd25efb280ac461c2a77f",
+    "notes": "Test delta: version bump + removed false 'archive too small' check in Windows updater.",
     "package_type": "delta",
     "base_version": "1.9.99"
   },
-  "signature": "SgiFVIE3E+TYtuPI5rPnAm0fhpTotv4ephhizonnqlj/yMOAA1YD+kprslJGfPqq43WNR+Wv+XBMstRTwm4re4xi9odMbkuBKcv11YXlJnOCQPy+psHnMUVJAHI5oDOaq57xG0KbzyboSkywpIFmcLzeFnWwCXaI3ZJrLBxBn5Qg4PhoibT9mRPE/acGY+0e4Si3gE/v5AdBet1WYgJEG2y3g4pSMow4rvKCq3Rb/RV+XIRWgYJlpZ1iR6Zd30YrUeN+D50ubysESH+c3zQfnrFokOPMLjx82si0FWYJJsnH0wYO4yCdrHz55pYZCdBjC9z8vjgucVsvTddwFbBrRrUZOOHhWSQ0Aw5gmEb/qoxpobyjeQ0EG5pFUjLAVpjg1BmRcjFOkDdaKQD+8IKpMWXvrvaJjTPa+2RJGl957TimQHd/OaGSOSqSjFco5kKE+WLxuMJTnRl7o68oMpTB8ksLnv1dMkjyADM9DWAbL1hIxlH1WgdvzxMw/yeGBsNW"
+  "signature": "QMmbr5nZgelCyi6jlQjpLLOaJT0cO0LeH6P7MjuynhYegzz2kZKC3WbiUhTFDopAcmTHY2c3k+cgjCSgQ+kIuONGKfqZ+48iu0AjKqmmkKkonhBQit2d7br8Vs2+8RkqM6fay9bTz9MfJP7aI5bk9JjrQSH9lQtYmU0MwpCPfuyvfWkQXWhtBBHIeM+cwzBGfq/D0bO034jG3CM7Fo90xXGSyvT+0DCCfY/g4f0LV8Olx4Cg/UBCMdDIPAYQaJHyjkVLG2zibXLb33TywdGvdieMRciClwwLnfhbib2PAuwIZdK5IUNaAhqdNoc7QPUyjJ079s5vhbY9XNkRMQkW5F/M7LA9RYoiAPza9u5PL/jby0TWRWJj02xG/FAe3wr1HLCb8wS3OIx24oKPR44slrcerpcfW3+cOoaPdSFMB+kPApcYJaCkL2SdEylZ+F9pks0Bn/AnZp3EDFrlGgiCyIBlSeYjE4SiCyLNnAPEFEj6aWKwqcmz77UnodBkOLqh"
 }
