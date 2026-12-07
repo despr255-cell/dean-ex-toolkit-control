@@ -1,9 +1,9 @@
 {
   "release": {
-    "version": "1.9.79",
-    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.79/Dean_ExToolkit_v1.9.79_UNIVERSAL_UPDATE.zip",
-    "sha256": "6d29503df33e64f0f2102fe17d9396ab8ccd6785af8a7b3d729a7d9e447e3c76",
-    "notes": "Universal Windows/macOS CEP package. Fixes COLDBET BONUS BLUE STROKE mask positioning by centering the existing mask to the STROKE text bounds. Preserves the existing mask shape, gradient, outline settings, and other plugin features. Includes both platform updaters."
+    "version": "1.9.94",
+    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.94/Dean_ExToolkit_v1.9.94_UNIVERSAL_UPDATE.zip",
+    "sha256": "3905ba79647429a3f5bc21cb3a78abba2ced8a40e2c8451f8968192d82f88ca4",
+    "notes": "Universal Windows/macOS full update. Coldbet ORANGE PROMO plate template uses the supplied shadow_cb.ffx Layer Style for text and shadow_cb_plash.ffx for the shape."
   },
-  "signature": "DbqlydlvxeRQS8k8Rco7Hs1E//fITgME+DEb3oBHBbWtxTKnd0RjLF1GwYDJO/qNCgsbfaxem5blM1K2rXok0XgE8YXcKDpOJILtYGVohepzOOArYx7Yi8Elum6vOr+R/IJ+QQ7E5fZajwnzYAJtDgWViCnFmg9Zli/uBgHGVWo9F6uFZ2onFT7DlWWwHOAITr7dbhtxjgYbPRRxGwOgJlWDRr9XcLHv0Okc4eiPoQOtZ7ozNMFd3TpP/vCA0k0wLwIJGF50/88tvdL92mBZTxk4xrOf7fX9++n6cBhWtgcFPc1M1S1vIuM7UmQNEwd2yAdcCvqgekG15DVWDH5vYjEQHePs/C/0NFhNCZz/00t4Jv6bYwKKwZOiCsLjkYmzYQqBtHcEYGFuklvXbvjhLZFebPIBq9oGaJcQ6kdVNX8Eg33PmRk23lC40tWmKag+11Xvz/MNGz1dOduOvLZiQpOyvjLW6IriZsCcWDu/W1P1IL6A2BwVdTIcN0Ay0Ppd"
+  "signature": "pvQeiUbHD9m0AhJlVTSIhBORsXfgdpYqZu/fmctIfO+elDcCZfgK2nzAFLIYFn+94TtXBzfsPUjnGZJBHMoLBfIT09mneIgQ/oxzcFV+JfFAk6BoJ6KrfElkPdihLacktVHo5K/Op0+oVXK2wP3al+t/8f92T6zCH8yn1l9Tn0tdBgKb3n0+AMjp4aPs8Tyjp8GmxNitZFyLA6XSVbvMH4I1czmsnkJCQfplBVX66x4mmw+1hHFYIxWHg1FY557dEcjNETuoDXgZq12Gn9qUpQhl27mkj4H8UTQqiLX0iYq1Ot3yx/yoQ7EdZeXFiLvsa9cZhOql3ZUrxH8++cgwjY1F4vuN0v6P77x/WYUra8xAPkfF61p0YWFRqN5tougDzREy7akJp8oZeUpU5EsvUCrzP+Ebr3Y0vx4ZJRHVjs6VNxEjFhFOZqX1ys4rEkLHpg7iOo+NKkHL6D4bLmeazfBks/8SGTPMvFhqwT84i18exbS8V3MxOl6PMFqZzUa5"
 }
