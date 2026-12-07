@@ -1,9 +1,11 @@
 {
   "release": {
-    "version": "1.9.95",
-    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.95/Dean_ExToolkit_v1.9.95_UNIVERSAL_UPDATE.zip",
-    "sha256": "adb992c175be8ede207b109176635117645bd635258b831bd01b5e8c2e15451c",
-    "notes": "Windows updater startup fix: corrected PowerShell updater error handling and parameter flow. Coldbet ORANGE PROMO plate retained with supplied text and shape shadow presets."
+    "version": "1.9.96",
+    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.96/Dean_ExToolkit_v1.9.96_COLDBET_ORANGE_PROMO_SHADOW_SCALE_DELTA_FROM_1.9.95.zip",
+    "sha256": "654eab7d827831bf9dd6de9d273eec400f8eff3434eb37f3c82b712b07817327",
+    "notes": "Delta from 1.9.95. Replaced the Coldbet ORANGE PROMO preview with the supplied image and compensated the plate Drop Shadow distance/softness for layer scaling.",
+    "package_type": "delta",
+    "base_version": "1.9.95"
   },
-  "signature": "Xe1xqzw/2yfkLg7LlYmT0et9Wyz2NKpMVmcz4l49+ATD4VlHcNLzSazuj2ISAke8ZO4imuOzzWKh8b6hetpi5RcuVjXteNu+1rxijbtOpMT7m++wwwKPjnYRekZGSTx2N6mUv71tcG8fWysaEA1qsCeiLeUnE1NXh4B/lgC8vWPr4Fro6ROfBYnj6UkcGcMWj+MJ3Pk57dNhMCA01G0bunhoZjqSynZ0naRGGF2maejssoouK2jD+5hePYoFBaW6Fbk5qwajcRR7bYb4l/FFvv/2fMZw/UNQtm+EVYLWXqq+9ay47LYjoxAJc223lGF6t9SEUZZbgYF45fsxT8A328xYG9A4xLudacz+cOnw2cjMWslSqsFaLvG2G6vr8JiJ2joL+pB+EcO33ri2+xIEFED1XyNEvpNPDVMo2QS1aD9NdRxod9TFi5r1Y/okEFZX2Hg8SZfSbI0g+McxnW831G92xyC/6q9yEkBRmLyWJNHihmNKz6azs1fyMT0u+ryE"
+  "signature": "fVSCuTD8+XTTSDPoKzfGkqDprEzFKaKMH917NEbHncdGILx4kPNFKcsLF8qrdokmmrJ0FnDOdpNzbiqx4CuvB0dowb9DaZhG8rwwP7xSpNOJS+78yxaPNJKPDykP80l6+fYepk6BkB7OehOR0Z1Bm3ieQSIbIs02BbbOnaK232TKm2c2Ow9BRl5mwvcDFiq02Zmm014sfJg+IcnNaERrSmiTiCzcZIo7jf+e3Rc2jIrV/osTC8tYQMtDslGBd1cNSaHKvf2UhKtKR2Ly+HH4UKn7yetrpwzr6xTKgy8KFXztpW2P/5MGEt2z/W3STo7TvJHrwb9cvArmd6ZWaHMEaYnz2Ypuyj6XlaPuRqCkOp78QR7spixG1CIGPX4rUrGGweAGx9QkmA2i5U5HExGZc8UQPwd/egC2qTKcpllcevgVrkz9HkU25cKN4e9Ym8hBnP0D3kHSvtIeAATAPlcO09d2MBxcT5DEr6v3PpA53bGKbK2URiDMgQI7bMsNGUE6"
 }
