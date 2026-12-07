@@ -2,12 +2,12 @@
   "release": {
     "version": "2.0",
     "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/2.0/Dean_ExToolkit_v2.0_PLATE_TEXT_DELTA_FROM_1.9.107.zip",
-    "sha256": "d1439c7b85c0f3e5b36e89488b40d8292762709afb3fa663881adbcf59af9b9d",
-    "notes": "Версия 2.0: плашки Spinbetter (обе фиолетовые) и Coldbet (синяя) добавляются сразу с фирменным текстом, привязанным к плашке.",
+    "sha256": "9c905c6d20577f73434109b6f99a256a09ab93a02287a622f79d58eb73fd58e0",
+    "notes": "Версия 2.0: плашки Spinbetter (обе фиолетовые) и Coldbet (синяя) добавляются сразу с фирменным текстом, привязанным к плашке. Orange Promo: тени плашки и текста масштабируются и вращаются вместе с плашкой.",
     "package_type": "delta",
     "base_version": "1.9.107",
     "full_download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/2.0/Dean_ExToolkit_v2.0_FULL.zip",
-    "full_sha256": "76a868b1b234f00767a60913e730dcff3d46a73186d77bc13ed1c39f63c2c345"
+    "full_sha256": "f3b94d1bd6088ba67a7adebadc748f6cffd6d40d55db4cd34bda4794f4f348ce"
   },
-  "signature": "Q+yXh/3cl9ZEMu2t7Ip3GPZ//vru4vHhaAnUXZlfoGCQPZZxhO6+6mk3neGCqG/olPGWqXcCiS17RsNvJT9ju0kMsVF+95wfT+EMRpcldOsVBksBUBF7QLhH2Fff4HL8lCEXpYFZ0tUUDWZKbRAv/tcovNhRHBNPNepmCJf47nbk1PnDe6lxaDYjlfrf+gPPcB4OaCUn8J0DzLmdL2WsCe5oYu8JuaOn8/ExrqBrUpbP0jeyUJ/C/gOmjY+VlasRMTt/YQEiWcND7/BDTgnSrHmgrqeJ7m+338crXiY4ux7S2ZO44aiE8luzgHisWSh27ZQCNAABuzj0999E7tcVyoBQCFKqTfJExSS2jE615lzFx46F2O4+X2RwXVvsXUpXM3ODgkOTLmA9zXxJhU7Vlx6nSTfPZDTBDnMWCR6YiDPcaNKLgjlkVovYrw+ipwXGoGZQn5+nhhVtXBMWyOvlhyLcvKGOKVs9qwMC58LrAHhUFPr0yNont5tnSQxGmGHj"
+  "signature": "V79IFEhqqWB8b+QwzgSLbcBGnTSIJCIUNS0t5B6/z2gzKWBps5fMP/iD2xs1hZJ5FWBdnHKMRyFl+XpvRPz38ijJrldWsjdPvkC18qFOabPuMJ84H/JwTtR9T7Q9CI0ZawWrp1p5BL+fzv9D4ZJ5ql3DQvMt12QHDDdcGw/d8lM/kvUO5XwEyeypeOyi68zLcNUay/JjMNmP3hv+xYSyAD5rS+1cIj3sHN/v3uInhypM1hyxHgSbjUoo+j5w3VKfnAT/rJTuxXAOyNyjIb3o9zXUQXvxpR6JBKGBQNrfvj5Pka3hop4Za9YRQdVGjlWIFkrbW0K0DYcs5OPm5bBigG+onJXNEey8G1N0GA6JZ5U6iNEbNVwpUwYk6acRkda2LUHJjVjgEhAbbIWKIWN3FZwQgw93vcFt060BVO8qBrojbrUCvSmgJdFAyKwpsXYlO4R8gvOAJ/nTL+sXRYwdP0uDuaNdh3s+sm4h5gZTfWJ5ym+oR/mXjLyV8kdxs34S"
 }
