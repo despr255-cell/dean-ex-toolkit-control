@@ -1,10 +1,11 @@
 {
   "release": {
-    "version": "1.9.99",
-    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.99/Dean_ExToolkit_v1.9.99_FULL.zip",
-    "sha256": "c617add58b7c5170d1b773424fe5fe61a12c4dd95d467533bdbd48fbc21a5c96",
-    "notes": "Full package 1.9.99: fixed auto-updater for Windows and macOS.",
-    "package_type": "full"
+    "version": "1.9.100",
+    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/1.9.100/Dean_ExToolkit_v1.9.100_TEST_DELTA_FROM_1.9.99.zip",
+    "sha256": "cd04f16ffe5ba9cdf3c61439dfec93c982792bee3e9aed934ffe219df247bdfe",
+    "notes": "Test delta: version bump only, to verify in-panel updates.",
+    "package_type": "delta",
+    "base_version": "1.9.99"
   },
-  "signature": "AEBAV25iqJ1z2mIgFx2Wo5FUYvuQluQa9J24hmJVGJcBOSdaIjo66foTmElkAWPkrdEdfadFqC+jxnpkJ3uoqpw4i6t2rl/9nPKcZXsvBBrNmfENkAPp6nH2tVKs33tjGDK+wbhsPVrLFJu+3NhhTKgJ4DL3DqJazUxuv9Keu+4AbwBMfverZ61omRBKxPdLMONq1wqckrwPABqaTv9Oj87DyFRNP9pRdNVPuvB0SFsAX5sQTh4JDZbSPOzH5PL/V37zMIlnghJFfQQaKykY6vd/GeihqiTyZxYL4Y+bVfxQUg1g2TMgrG9W0X4yz0b6WcFeExudg3rfjqbPU+cxHTJz6r2E/CSbYZqk2rb3FCWCd/vLvK+niMUDfB+c/OU1gbL5VZBfmee8yVFHqMAMHiImhxVEzlShXvsGZtuGF5Ezp1evyaPJXeun9liUGjkYc6MOD8H+gOOnmxY1X9aQHqc8/ceMwyNb8MhXpGMXsbz4WB/54bxruL70bhlea6vs"
+  "signature": "SgiFVIE3E+TYtuPI5rPnAm0fhpTotv4ephhizonnqlj/yMOAA1YD+kprslJGfPqq43WNR+Wv+XBMstRTwm4re4xi9odMbkuBKcv11YXlJnOCQPy+psHnMUVJAHI5oDOaq57xG0KbzyboSkywpIFmcLzeFnWwCXaI3ZJrLBxBn5Qg4PhoibT9mRPE/acGY+0e4Si3gE/v5AdBet1WYgJEG2y3g4pSMow4rvKCq3Rb/RV+XIRWgYJlpZ1iR6Zd30YrUeN+D50ubysESH+c3zQfnrFokOPMLjx82si0FWYJJsnH0wYO4yCdrHz55pYZCdBjC9z8vjgucVsvTddwFbBrRrUZOOHhWSQ0Aw5gmEb/qoxpobyjeQ0EG5pFUjLAVpjg1BmRcjFOkDdaKQD+8IKpMWXvrvaJjTPa+2RJGl957TimQHd/OaGSOSqSjFco5kKE+WLxuMJTnRl7o68oMpTB8ksLnv1dMkjyADM9DWAbL1hIxlH1WgdvzxMw/yeGBsNW"
 }
