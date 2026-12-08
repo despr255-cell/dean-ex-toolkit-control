@@ -1,13 +1,13 @@
 {
   "release": {
-    "version": "2.0",
-    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/2.0/Dean_ExToolkit_v2.0_PLATE_TEXT_DELTA_FROM_1.9.107.zip",
-    "sha256": "cf44ae96339172a469005cc2d04208435273f405cc34ace6e9640b171ca423d1",
-    "notes": "Версия 2.0: плашки Spinbetter и Coldbet добавляются сразу с фирменным текстом; тени Orange Promo следуют за плашкой; исправлена ошибка «Нет определения JSON» на macOS.",
+    "version": "2.0.1",
+    "download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/2.0.1/Dean_ExToolkit_v2.0.1_MAC_JSON_FIX_DELTA_FROM_2.0.zip",
+    "sha256": "d50b553d8c32e4368a45329c9a75c2b94389e2fe0fd095ea598548e5baa0b4cf",
+    "notes": "2.0.1: исправлена ошибка «Нет определения JSON» на macOS (логотипы, фоны, плашки, GIF, Эмодзи); тени плашки Orange Promo следуют за масштабом и поворотом.",
     "package_type": "delta",
-    "base_version": "1.9.107",
-    "full_download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/2.0/Dean_ExToolkit_v2.0_FULL.zip",
-    "full_sha256": "30e78124cf0757de99bf8aac6fb34017aa1fcf7fc170fc9532ddedc597984f25"
+    "base_version": "2.0",
+    "full_download_url": "https://github.com/despr255-cell/dean-ex-toolkit-control/releases/download/2.0.1/Dean_ExToolkit_v2.0.1_FULL.zip",
+    "full_sha256": "004720e19d1b4a508c5cf0870638a16f2463a4ca9228f295e0dfea116af7269d"
   },
-  "signature": "gphWzFuFduFVyfH9SuZXbJSsr/JyEM2FnacBk6s0H+HvPdOLmf1GmP5Z7njDgN7rNrIvcEH2dqEjYTCxi1lKfiGsR4xONaZW2SWM5pq0gHwZjDv57Hf7BR6H5kWV7z34MPYBzhZ0zy6b5kujfmKgPN7NNbzbb4hT1WojWwrZkw/K+CN7bzaJKR7ssNIhlzi6dPUlR8yH9oiqaxbjcYe8owECbvzO+uaHOhjsk3tF3hEml3FmDu5ijYA7gSHwLIY4SG8GteIbIouXQGmeH6YwYq/KhqHrP7XLlfekHxa7LZO3vXoRwE+sItE4BG1KdRydrL7WYFvkxpfZSA1GdB3TOfiwhOEnGWWGILE3gEt802nKoHiiMDZjB9WqwmJ9c5+yBhQ7qRsOFlTWHvmRjemzOtl8USV7S8CWGz1pGE+V7l6ArgXh8bNHW4zN0IlIKlRL+fYz9dSVpCQi0runiCMYRKvp9YXDZtku8kK1RzpcW47Fk9n+6ivT6ylFXZn2g+UK"
+  "signature": "Z7CmqrN0dj2nQKad2XWPfet3dYDy6rmJGOV7lRFP+2gbDzYCtNQgA6Ecg5CL63aOLHfdu4VH7AHfiBaIXy40B8lPsMo8gYaf38PwzinE63vwV6NNeS/ufu/g9adAr8Xuen0fRNSSFPoVHLwZEcCvS3Vx5RNRwz/mWkYn954KrHUoUcd1wZrplROOii39sj9J1ixTBhxOIhp3TDIoLLxO4c0e7+wsw3HZAzsn4ekKAB1NWNc+177ZEZLmW8H06C5tyzmHMyYmIqR052ef/VhaEdGzqSTsrKqpqjqdWHA0xWjsCjiUDMsYUhfr6B2A5XZHkDpwDE9xUzV+aPF21qDtXnzU89+lIueuv/UckbnvQNCeHvdx6RsSmALMw7Ime1mQxzdjpuEvFQg14EEu4QfBTp53Pxr23AvxRMfgYTKP8mkX/nRlKu7+gAou9G/5Cfvz3/y6FFKzw2tRApHct887b4A+/Fq2W25BCeWTmJfcqMTxzzDafYPrNKIMO3wyVYK0"
 }
